@@ -1,0 +1,19 @@
+body {
+    background-color: #384959;
+    color: white;
+}
+
+#root {
+    width: 100%;
+}
+
+::backdrop {
+    background-color: rgba(0, 0, 0, 50%);
+}
+
+dialog {
+    width: 40%;
+    min-width: 320px;
+    background-color: whitesmoke;
+    border: none;
+}
